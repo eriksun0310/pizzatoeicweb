@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CONTACT_EMAIL } from "./site";
+import { CONTACT_EMAIL, THREADS_HANDLE, THREADS_URL } from "./site";
 
 export default function SiteFooter() {
   return (
@@ -10,7 +10,18 @@ export default function SiteFooter() {
           {CONTACT_EMAIL}
         </a>
       </p>
-      <p className="mt-2">
+      <p className="mt-1">
+        Threads:{" "}
+        <a
+          href={THREADS_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-link underline"
+        >
+          {THREADS_HANDLE}
+        </a>
+      </p>
+      <p className="mt-3">
         <Link href="/" className="text-link underline">
           ← 返回首頁
         </Link>

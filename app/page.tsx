@@ -4,6 +4,8 @@ import {
   APP_NAME_ZH,
   CONTACT_EMAIL,
   LAST_UPDATED,
+  THREADS_HANDLE,
+  THREADS_URL,
 } from "./_components/site";
 
 export default function Home() {
@@ -52,6 +54,17 @@ export default function Home() {
           聯絡我們:{" "}
           <a href={`mailto:${CONTACT_EMAIL}`} className="text-link underline">
             {CONTACT_EMAIL}
+          </a>
+        </p>
+        <p className="mt-1">
+          Threads:{" "}
+          <a
+            href={THREADS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-link underline"
+          >
+            {THREADS_HANDLE}
           </a>
         </p>
         <p className="mt-2">最後更新:{LAST_UPDATED}</p>

@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
 import LegalPage from "../_components/LegalPage";
-import { APP_NAME_EN, APP_NAME_ZH, CONTACT_EMAIL } from "../_components/site";
+import {
+  APP_NAME_EN,
+  APP_NAME_ZH,
+  CONTACT_EMAIL,
+  THREADS_HANDLE,
+  THREADS_URL,
+} from "../_components/site";
 
 export const metadata: Metadata = {
   title: "隱私政策",
@@ -149,9 +155,20 @@ export default function PrivacyPage() {
 
       <h2 id="contact">八、聯絡我們</h2>
       <p>
-        如對本隱私政策有任何疑問,歡迎來信:{" "}
-        <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+        如對本隱私政策有任何疑問,歡迎透過以下方式與我們聯絡:
       </p>
+      <ul>
+        <li>
+          Email:{" "}
+          <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+        </li>
+        <li>
+          Threads:{" "}
+          <a href={THREADS_URL} target="_blank" rel="noopener noreferrer">
+            {THREADS_HANDLE}
+          </a>
+        </li>
+      </ul>
 
       <hr className="my-12 border-border" />
 
@@ -340,9 +357,19 @@ export default function PrivacyPage() {
 
           <h3>8. Contact Us</h3>
           <p>
-            If you have any questions about this Privacy Policy, please email us
-            at: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+            If you have any questions about this Privacy Policy, contact us via:
           </p>
+          <ul>
+            <li>
+              Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+            </li>
+            <li>
+              Threads:{" "}
+              <a href={THREADS_URL} target="_blank" rel="noopener noreferrer">
+                {THREADS_HANDLE}
+              </a>
+            </li>
+          </ul>
         </div>
       </details>
     </LegalPage>
