@@ -1,65 +1,61 @@
-import Image from "next/image";
+import Link from "next/link";
+import {
+  APP_NAME_EN,
+  APP_NAME_ZH,
+  CONTACT_EMAIL,
+  LAST_UPDATED,
+} from "./_components/site";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+    <main className="mx-auto flex w-full max-w-[720px] flex-1 flex-col px-5 py-14 sm:px-6 sm:py-20">
+      <div className="text-5xl" aria-hidden>
+        🍕
+      </div>
+      <h1 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
+        {APP_NAME_ZH}
+        <span className="ml-2 text-xl font-normal text-muted">
+          {APP_NAME_EN}
+        </span>
+      </h1>
+      <p className="mt-4 text-lg leading-8 text-muted">
+        幫台灣多益考生每天 5 分鐘背英文單字的學習 App。免註冊、免帳號,
+        學習進度都存在你的裝置本機,輕鬆累積實力。
+      </p>
+
+      <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+        <Link
+          href="/privacy"
+          className="flex h-12 items-center justify-center rounded-xl bg-foreground px-6 font-medium text-background transition-opacity hover:opacity-90"
+        >
+          隱私政策
+        </Link>
+        <Link
+          href="/terms"
+          className="flex h-12 items-center justify-center rounded-xl border border-border px-6 font-medium transition-colors hover:bg-card"
+        >
+          使用條款
+        </Link>
+      </div>
+
+      <div className="mt-10 rounded-2xl border border-border bg-card p-5 text-sm leading-7 text-muted">
+        <p className="font-medium text-foreground">關於這個 App</p>
+        <ul className="mt-2 list-disc space-y-1 pl-5">
+          <li>每天 5 分鐘,用零碎時間背多益單字</li>
+          <li>完全免註冊、免帳號,不蒐集姓名 / email / 電話</li>
+          <li>學習進度存在裝置本機,不上傳到我們的伺服器</li>
+        </ul>
+      </div>
+
+      <footer className="mt-auto border-t border-border pt-6 text-sm text-muted">
+        <p>
+          聯絡我們:{" "}
+          <a href={`mailto:${CONTACT_EMAIL}`} className="text-link underline">
+            {CONTACT_EMAIL}
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+        </p>
+        <p className="mt-2">最後更新:{LAST_UPDATED}</p>
+      </footer>
+    </main>
   );
 }

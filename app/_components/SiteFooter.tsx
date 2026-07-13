@@ -1,0 +1,20 @@
+import Link from "next/link";
+import { CONTACT_EMAIL } from "./site";
+
+export default function SiteFooter() {
+  return (
+    <footer className="mt-16 border-t border-border pt-6 text-sm text-muted">
+      <p>
+        聯絡我們:{" "}
+        <a href={`mailto:${CONTACT_EMAIL}`} className="text-link underline">
+          {CONTACT_EMAIL}
+        </a>
+      </p>
+      <p className="mt-2">
+        <Link href="/" className="text-link underline">
+          ← 返回首頁
+        </Link>
+      </p>
+    </footer>
+  );
+}
