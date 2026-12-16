@@ -61,6 +61,14 @@ export default function PrivacyPage() {
           <strong>不會取得你的信用卡號或其他付款資料</strong>。
         </li>
         <li>
+          <strong>麥克風與語音辨識:</strong>
+          只有在你使用「跟讀」或「口說測驗」並允許權限後,才會使用麥克風。
+          聲音會交由手機系統的語音辨識服務轉成文字,可能會傳送給 Apple 或 Google 處理。
+          跟讀錄音只暫存在你的裝置,離開跟讀頁就會刪除,
+          <strong>不會上傳到我們的伺服器</strong>。
+          我們只統計匿名的練習結果(例如是否唸對),不含錄音。不允許時仍可使用其他練習。
+        </li>
+        <li>
           <strong>網路連線資訊(音檔 CDN,Cloudflare R2):</strong>
           播放單字或例句發音時,App 會向內容傳遞網路(CDN)請求音檔,
           過程中會涉及一般網路連線資訊(例如 IP 位址)。我們不會就此另作額外蒐集或分析。
@@ -237,6 +245,19 @@ export default function PrivacyPage() {
                 do not receive your credit card number or other payment data
               </strong>
               .
+            </li>
+            <li>
+              <strong>Microphone and speech recognition:</strong> The microphone
+              is used only when you use “Pronunciation Practice” (跟讀) or the
+              “Speaking Quiz” (口說測驗) and have granted permission. Your voice
+              is converted to text by your phone’s system speech recognition
+              service and may be sent to Apple or Google for processing.
+              Pronunciation practice recordings are stored only temporarily on
+              your device, are deleted when you leave the practice screen, and{" "}
+              <strong>are never uploaded to our servers</strong>. We only collect
+              anonymous practice results (such as whether a word was recognized
+              correctly), not recordings. If you do not grant permission, you can
+              still use the other exercises.
             </li>
             <li>
               <strong>Network connection information (audio CDN, Cloudflare R2):</strong>{" "}
