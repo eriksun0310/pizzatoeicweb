@@ -11,6 +11,7 @@ import {
 export const metadata: Metadata = {
   title: "使用條款",
   description: `${APP_NAME_ZH}(${APP_NAME_EN})使用條款:服務說明、授權範圍、App 內購買與退款、免責聲明與準據法。`,
+  alternates: { canonical: "/terms" },
 };
 
 export default function TermsPage() {

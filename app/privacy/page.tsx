@@ -10,7 +10,8 @@ import {
 
 export const metadata: Metadata = {
   title: "隱私政策",
-  description: `${APP_NAME_ZH}(${APP_NAME_EN})隱私政策:本 App 免註冊、免帳號,不蒐集可識別個人身分的資料,學習進度存在裝置本機。`,
+  description: `${APP_NAME_ZH}(${APP_NAME_EN})隱私政策:本 App 免註冊、免帳號,不蒐集可識別個人身分的資料,學習進度存在裝置本機,並說明廣告、匿名統計與麥克風的使用方式。`,
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPage() {

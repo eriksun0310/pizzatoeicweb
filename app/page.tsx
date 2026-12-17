@@ -1,12 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   APP_NAME_EN,
   APP_NAME_ZH,
   CONTACT_EMAIL,
   LAST_UPDATED,
+  LEARNING_MAP_LABEL,
+  LEARNING_MAP_URL,
   THREADS_HANDLE,
   THREADS_URL,
 } from "./_components/site";
+
+export const metadata: Metadata = {
+  title: { absolute: `${APP_NAME_ZH} ${APP_NAME_EN}｜每天 5 分鐘背多益單字` },
+  description: `${APP_NAME_ZH}(${APP_NAME_EN})是幫台灣多益考生每天 5 分鐘背英文單字的 App,免註冊、免帳號。這裡提供隱私政策、使用條款與聯絡方式。`,
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
@@ -38,6 +47,14 @@ export default function Home() {
         >
           使用條款
         </Link>
+        <a
+          href={LEARNING_MAP_URL}
+          target="_blank"
+          rel="noopener"
+          className="flex h-12 items-center justify-center rounded-xl border border-border px-6 font-medium transition-colors hover:bg-card"
+        >
+          {LEARNING_MAP_LABEL}
+        </a>
       </div>
 
       <div className="mt-10 rounded-2xl border border-border bg-card p-5 text-sm leading-7 text-muted">

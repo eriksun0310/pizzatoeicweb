@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "./_components/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "披薩多益 Pizza TOEIC",
     template: "%s｜披薩多益 Pizza TOEIC",
